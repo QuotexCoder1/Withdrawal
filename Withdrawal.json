@@ -110,10 +110,6 @@
       "name": "M",
       "password": "m"
     },
-    "uid_471715": {
-      "name": "My",
-      "password": "m"
-    },
     "uid_555343": {
       "name": "My",
       "password": "m"
@@ -181,6 +177,10 @@
     "uid_154932": {
       "name": "AfridiTrader 3 device android",
       "password": "a"
+    },
+    "uid_898229": {
+      "name": "My",
+      "password": "m"
     }
   },
   "blocked": [
